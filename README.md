@@ -87,15 +87,6 @@ Dashboard + Alerts
 
 
 
-Suggested screenshots:
-
-- Dashboard Overview
-- Transaction Monitoring
-- SHAP Explanation
-- Threat Map
-- AI Decision Pipeline
-- Risk Trend Graph
-
 ---
 
 # 🛠️ Tech Stack
