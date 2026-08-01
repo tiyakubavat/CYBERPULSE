@@ -73,7 +73,19 @@ Dashboard + Alerts
 
 # 📷 Dashboard Preview
 
-> Add screenshots here after uploading them.
+<img width="1857" height="872" alt="image" src="https://github.com/user-attachments/assets/d6f6c1ca-d283-4b32-b1c9-5f4659da04f1" />
+<img width="1846" height="876" alt="image" src="https://github.com/user-attachments/assets/dbdb3584-328b-4828-a243-305c4c41c8cf" />
+<img width="1857" height="862" alt="image" src="https://github.com/user-attachments/assets/44158bbf-6686-40d5-bde5-41aa3efd8a3e" />
+<img width="1741" height="665" alt="image" src="https://github.com/user-attachments/assets/3ba29ac8-81c3-47f1-9bc6-24dd3b011907" />
+<img width="1637" height="622" alt="image" src="https://github.com/user-attachments/assets/1dc879c0-02c4-489b-9430-0def0317dfa1" />
+<img width="1692" height="751" alt="image" src="https://github.com/user-attachments/assets/2189b5e8-b81b-47a1-8f9a-b8aecd620c12" />
+<img width="1756" height="795" alt="image" src="https://github.com/user-attachments/assets/5524a42e-d5ac-4f96-ab60-5cd4c9a006bf" />
+<img width="1666" height="605" alt="image" src="https://github.com/user-attachments/assets/30826e57-eadf-4d83-854c-14bdeb23a12c" />
+<img width="1760" height="632" alt="image" src="https://github.com/user-attachments/assets/5eac7895-b236-4ce6-92f7-fb42c7f0f6a5" />
+<img width="1792" height="687" alt="image" src="https://github.com/user-attachments/assets/16ed5ad7-8224-45c5-8ad0-f2e8ed4649e7" />
+<img width="1767" height="671" alt="image" src="https://github.com/user-attachments/assets/e875fbec-d577-4a4b-8c92-b2a4046bb152" />
+
+
 
 Suggested screenshots:
 
@@ -197,9 +209,9 @@ The project demonstrates:
 
 # 👥 Team
 
-Developed by Team CyberPulse AI.
+Developed by Team Two Factor Authentication.
 
-Hackathon Project • 2026
+Cyberathon 2026
 
 ---
 
